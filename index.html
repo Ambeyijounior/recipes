@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Your Next Meal - Recipe Discovery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🍳</span>
+                <span>Find Your Next Meal</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#recipes" class="nav-link">Recipes</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Find Your Next Meal</h1>
+            <p class="hero-subtitle">Discover delicious recipes by ingredient</p>
+            
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Enter an ingredient (e.g., chicken, pasta)"
+                    autocomplete="off"
+                >
+                <button id="searchBtn" class="search-btn">Search</button>
+            </div>
+        </div>
+        
+        <div class="hero-image">
+            <div class="floating-ingredients">
+                <div class="ingredient tomato">🍅</div>
+                <div class="ingredient basil">🌿</div>
+                <div class="ingredient oil">🫒</div>
+                <div class="ingredient garlic">🧄</div>
+                <div class="ingredient bell-pepper">🫑</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section id="recipes" class="recipes-section">
+        <h2 class="section-title">Featured Recipes</h2>
+        <div id="recipesContainer" class="recipes-grid">
+            <!-- Recipes will be populated here -->
+        </div>
+        <div id="noResults" class="no-results" style="display: none;">
+            <p>No recipes found. Try a different ingredient!</p>
+        </div>
+    </section>
+
+    <!-- Recipe Modal -->
+    <div id="recipeModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <h2 id="modalTitle"></h2>
+                <div id="modalImage" class="modal-image"></div>
+                <h3>Ingredients:</h3>
+                <ul id="modalIngredients"></ul>
+                <h3>Instructions:</h3>
+                <p id="modalInstructions"></p>
+                <div class="modal-footer">
+                    <p id="modalPrepTime"></p>
+                    <p id="modalServings"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer with Creator Credit -->
+    <footer class="footer" id="about">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About This Website</h3>
+                <p>Find Your Next Meal is a recipe discovery platform that helps you find delicious recipes based on your ingredients.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#recipes">Recipes</a></li>
+                </ul>
+            </div>
+            <div class="footer-section creator-credit">
+                <h3>Creator</h3>
+                <p class="creator-name">Created by <strong>Mubarak</strong></p>
+                <p class="creator-year">© 2026 Find Your Next Meal. All rights reserved.</p>
+                <div class="creator-badge">
+                    <span class="badge-icon">✨</span>
+                    <span>Crafted with passion</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
